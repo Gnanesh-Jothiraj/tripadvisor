@@ -1,0 +1,616 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    
+}
+*{
+     font-family: "Alata", sans-serif;
+}
+.nav__a{
+    margin-left: 60px;
+     display: flex;
+     align-items: center;
+     
+}
+.nav__a img:hover{
+    cursor: pointer;
+}
+.nav__a h1:hover{
+    cursor: pointer;
+}
+
+.nav__a img{
+    height: 80px;
+    width: 80px;
+}
+.nav__button{
+    display: flex;
+    gap: 60px;
+    margin-left: 250px;
+    margin-top: 10px;
+    align-items: center;
+}
+.nav__button button{
+    border: none;
+    font-size: large;
+    padding: 10px;
+}
+.nav__button button:hover{
+    
+     border-bottom: solid black 2px;
+     cursor: pointer;
+}
+.nav__sign{
+
+    margin-top: 10px;
+    margin-left: 200px;
+    display: flex;
+    gap: 30px;
+
+}
+.nav__sign button{
+    border: none;
+    font-size: large;
+    
+}
+.nav__sign button:hover{
+    cursor: pointer;
+    
+}
+.nav__sign__b{
+    background-color: black;
+    border-radius: 50px;
+    color: white;
+    padding: 10px;
+    align-items: center;
+    
+    
+}
+
+
+.head{
+    margin-top: 50px;
+    text-align: center;
+    margin-left: 0;
+    font-size: 70px;
+    color: black;
+}
+.footer__1{
+     display: flex;
+     gap: 30px;
+     background-color: black;
+}
+.footer__1 p{
+    margin: 20px;
+    background-color: black;
+    color: white;
+}
+.footer__2{
+    display: flex;
+    align-items: center;
+    margin: 25px;
+    justify-content: space-between;
+    background-color: black;
+}
+.footer__2 h1,.footer__2 p{
+    background-color: black;
+    color: white;
+}
+.footer__1__s1{
+    background-color: black;
+}
+.footer__1__s2{
+    background-color: black;
+}
+.footer__1__s3{
+    background-color: black;
+}
+.footer{
+    background-color: black;
+    padding: 20px;
+    margin: 40px;
+    border-radius: 45px;
+ 
+    
+}
+.footer p:hover{
+    cursor: pointer;
+    border-bottom: solid white 1px;
+    width: fit-content;
+}
+.sbar__icon button{
+    border: none;
+    font-size: large;
+    
+   
+}
+
+.sbar__icon{
+    display: flex;
+    gap: 30px;
+    margin-left: 350px;
+    margin-top: 30px;
+    align-items: center;
+
+}
+
+.sbar__icon button:hover{
+    border-bottom: solid black 2px;
+    cursor: pointer;
+}
+
+.search__main{
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+    border: solid black 2px;
+    border-radius: 25px;
+    width: 50%;
+    align-items: center;
+    margin-top: 35px;
+    margin-left: 350px;
+}
+.search__main input{
+   width: 100%;
+   border: none;
+   font-size: 17px;
+}
+.search__main input:focus{
+    outline: none;
+}
+.search__main button{
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 15px;
+    border-radius: 25px;
+}
+.search__main button:hover{
+       cursor: pointer;
+}
+
+.bg{
+    margin-top: 60px;
+    margin-left: 65px;
+}
+.bg img{
+    width: 95%;
+    height: 600px;
+    border-radius: 35px;
+}
+.ad {
+    margin-top: 60px;
+    margin-left: 65px;
+}
+.ad h2,.ad p{
+      margin-top: 10px;
+}
+
+.ad__img{
+    display: flex;
+    gap: 25px;
+    
+}
+.ad__img1{
+    position: relative;
+}
+.ad__img1 img{
+    margin-top: 15px;
+    width: 300px;
+    height: 300px;
+    border-radius: 30px; 
+    
+}
+.ad__img1 h2{
+    position: absolute;
+    bottom: 20px;
+    left: 15px;
+    background-color: transparent;
+    color: white;
+   
+}
+
+.ad2
+{
+    margin-left: 65px;
+    margin-top: 60px;
+}
+
+.ad2 h3,.ad2 p{
+        margin-top: 10px;
+}
+.ad2__img{
+    display: flex;
+    gap: 25px;
+}
+.ad2__img1 img{
+    margin-top: 15px;
+    width: 300px;
+    height: 300px;
+    border-radius: 30px;
+}
+.ad2__img1 h4{
+     width: 290px;
+      margin-left: 15px;
+}
+.ad2__img1 p{
+    font-size: small;
+     margin-left: 15px;
+}
+.ad3{
+    margin-left: 65px;
+    margin-top: 60px;
+}
+.ad3 h3,.ad3 p{
+        margin-top: 10px;
+}
+.ad3__img{
+    display: flex;
+    gap: 25px;
+}
+
+.ad3__img1 img{
+    margin-top: 15px;
+    width: 300px;
+    height: 300px;
+    border-radius: 30px;
+}
+.ad3__img1 h4{
+    width: 290px;
+     margin-left: 15px;
+}
+.ad3__img1 p{
+    font-size: small;
+     margin-left: 15px;
+}
+
+
+.bg2{
+    margin-top: 60px;
+    margin-left: 65px;
+}
+.bg2 img{
+    width: 95%;
+    height: 600px;
+    border-radius: 35px;
+}
+.ad4{
+    margin-top: 60px;
+    margin-left: 115px; 
+}
+.ad4 h2{
+    margin-top: 25px;
+  
+}
+.ad4__img{
+    display: flex;
+    gap: 20px;
+}
+.ad4__img1 img{
+    margin-left: 0px;
+    margin-top: 25px;
+    width: 400px;
+    height: 250px;
+    border-radius: 25px;
+}
+.ad4__img1 h4{
+    width: 390px;
+    margin-left: 15px;
+}
+.ad5{
+    margin-top: 60px;
+    margin-left: 115px;
+}
+.ad5 h2,.ad5 p{
+
+     margin-top: 10px;
+}
+
+.ad5__img{
+    display: flex;
+    gap: 25px;
+    
+}
+.ad5__img1 img{
+    margin-top: 15px;
+    width: 300px;
+    height: 300px;
+    border-radius: 30px;
+    
+}
+.ad5__img1 h4{
+   
+     margin-left: 15px;
+     margin-top: 5px;
+     width: 250px;
+    
+}
+.ad5__img1 p{
+    font-size: small;
+     margin-left: 15px;
+}
+
+.ad5__img1 button{
+    margin-left: 15px;
+    margin-top: 5px;
+    padding: 4px;
+    color:white;
+    background-color:black;
+    border: none;
+    display: block;
+}
+
+.ad7{
+    margin-top: 60px;
+    margin-left: 65px;
+}
+.ad7 h2{
+      margin-top: 10px;
+}
+
+.ad7__img{
+    display: flex;
+    gap: 20px;
+    
+}
+.ad7__img1{
+    position: relative;
+}
+.ad7__img1 img{
+    margin-top: 15px;
+    width: 300px;
+    height: 370px;
+    border-radius: 30px;
+    
+}
+.ad7__img1 h2{
+    position: absolute;
+    bottom: 70px;
+    left: 15px;
+    background-color: transparent;
+    color: white;
+   
+}
+.ad7__img1 p{
+    width: 280px;
+     margin-left: 15px;
+}
+
+.bg4{
+    margin-top: 60px;
+    margin-left: 65px;
+}
+.bg4 img{
+    width: 95%;
+    height: 600px;
+    border-radius: 35px;  
+}
+.bg4{
+    position: relative;
+}
+.bg4 h1{
+    position: absolute;
+    
+    top: 0;
+    background-color: transparent;
+    color:white;
+    left: 10%;
+    width: 40%;
+    top: 20%;
+    font-size: 62px;
+}
+
+.bg4 p{
+    position: absolute;
+   
+    top: 0;
+    background-color: transparent;
+    color: white;
+    left: 10%;
+    top: 63%;
+    font-size: 32px;
+}
+.bg4 button{
+
+    border: none;
+    background-color:white;
+    color: black;
+    border-radius: 25px;
+    position: absolute;
+    top: 75%;
+    left: 10%;
+    padding: 10px;
+}
+.bg4 button:hover{
+    cursor: pointer;
+}
+.ad{   
+    margin-left: 115px;
+}
+.ad3{
+    margin-left: 110px;
+}
+.ad2{
+    margin-left: 110px;
+}
+.ad7{
+    margin-left: 130px;
+}                 
+
+.bg2{
+    position: relative;
+}
+.bg2 h1{
+    position: absolute;
+    
+    top: 0;
+    background-color: transparent;
+    color:white;
+    left: 10%;
+    width: 40%;
+    top: 30%;
+    font-size: 62px;
+}
+
+.bg2 p{
+    position: absolute;
+   
+    top: 0;
+    background-color: transparent;
+    color: white;
+    left: 10%;
+    top: 60%;
+    font-size: 32px;
+}
+.bg2 button{
+
+    border: none;
+    background-color:white;
+    color: black;
+    border-radius: 25px;
+    position: absolute;
+    top: 70%;
+    left: 10%;
+    padding: 10px;
+}
+.bg2 button:hover{
+    cursor: pointer;
+}
+
+
+.bg{
+    position: relative;
+}
+.bg h1{
+    position: absolute;
+    
+    top: 0;
+    background-color: transparent;
+    color:white;
+    left: 10%;
+    width: 40%;
+    top: 25%;
+    font-size: 62px;
+}
+
+.bg p{
+    position: absolute;
+   
+    top: 0;
+    background-color: transparent;
+    color: white;
+    left: 10%;
+    top: 70%;
+    font-size: 32px;
+}
+.bg button{
+
+    border: none;
+    background-color:white;
+    color:black ;
+    border-radius: 25px;
+    position: absolute;
+    top: 80%;
+    left: 10%;
+    padding: 10px;
+}
+.bg button:hover{
+    cursor: pointer;
+}
+.bg img:hover{
+    cursor: pointer;
+}
+.bg h1:hover{
+    cursor: pointer;
+}
+.bg p:hover{
+    cursor: pointer;
+}
+.ad__img1 img:hover{
+    cursor: pointer;
+}
+.ad3__img1 img:hover{
+    cursor: pointer;
+}
+.ad2__img1 img:hover{
+    cursor: pointer;
+}
+.ad4__img1 img:hover{
+    cursor: pointer;
+}
+.ad5__img1 img:hover{
+    cursor: pointer;
+}
+.ad5__img1 button:hover{
+    cursor: pointer;
+}
+.ad6__img1 img:hover{
+    cursor: pointer;
+}
+.ad7__img1 img:hover{
+    cursor: pointer;
+}
+  
+.ad5__img1{
+    position: relative;
+}
+
+.ad5__img1 i:hover{
+    cursor: pointer;
+}
+
+
+.ad4__img1{
+    position: relative;
+}
+.ad4__img1 i{
+    position: absolute;
+    right: 25px;
+    top: 40px;
+    background-color: white;
+    padding: 5px;
+    border-radius: 55px;
+}
+.ad4__img1 i:hover{
+    cursor: pointer;
+}
+
+
+
+
+.ad2__img1{
+    position: relative;
+}
+
+.ad2__img1 i:hover{
+    cursor: pointer;
+} 
+.ad2__img1 h4:hover{
+    cursor: pointer;
+}
+.ad2__img1 p:hover{
+    cursor: pointer;
+}
+
+.ad3__img1{
+    position: relative;
+}
+.fa-regular{
+    position: absolute;
+    right:15px;
+    top: 30px;
+    background-color: white;
+    padding: 5px;
+    border-radius: 55px;
+}
+.ad3__img1 i:hover{
+    cursor: pointer;
+} 
+.ad3__img1 h4:hover{
+    cursor: pointer;
+}
+.ad3__img1 p:hover{
+    cursor: pointer;
+}
+
